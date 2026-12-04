@@ -1,0 +1,11 @@
+robot_name = input("Enter name of the bot: ")
+weight= input("The weight is: ")
+purpose = input("The purpose is: ")
+colour= input("The colour is: ")
+
+print()
+print("---- Robot Details ----")
+print("Robot Name:", robot_name)
+print("Weight:", weight, "kg")
+print("Colour:", colour)
+print("Purpose:", purpose)

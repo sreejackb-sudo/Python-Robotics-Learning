@@ -1,0 +1,8 @@
+Robot_name=input("Enter the name of the bot")
+Battery= int(input("Enter the battery percentage(%):"))
+print("\n---robot details---")
+print("Robot name is:",Robot_name)
+print("Battery>50:",Battery>50)
+print("Battery<25:",Battery<25)
+print("Battery==90:",Battery==90)
+print("Battery!=100:", Battery!=100)
